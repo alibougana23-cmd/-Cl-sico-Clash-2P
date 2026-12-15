@@ -1,0 +1,6 @@
+{
+  "name": "Elite Pitch",
+  "description": "2-player local landscape football game on a single phone with dual analog sticks, stadium physics, and custom clubs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
